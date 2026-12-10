@@ -12,7 +12,8 @@
         {
           "RNMapboxMapsDownloadToken": "sk.eyJ1IjoiZGppbnBhcmsxIiwiYSI6ImNsczc5amF0bzFxcGcybGw4eDdtanAwajgifQ.xMLaVK6pM389orTVSH9oDw"
         }
-      ]
+      ],
+      "expo-status-bar"
     ],
     "splash": {
       "image": "./assets/splash.png",
