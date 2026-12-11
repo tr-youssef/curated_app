@@ -24,9 +24,6 @@ platform :ios, podfile_properties['ios.deploymentTarget'] || '16.4'
 
 prepare_react_native_project!
 
-# @generated begin @rnmapbox/maps-rnmapboxmapsimpl - expo prebuild (DO NOT MODIFY) sync-e01c162610d09cffd1049e0ee01bfa6c142dae84
-$RNMapboxMapsDownloadToken = 'sk.eyJ1IjoiZGppbnBhcmsxIiwiYSI6ImNsczc5amF0bzFxcGcybGw4eDdtanAwajgifQ.xMLaVK6pM389orTVSH9oDw'
-# @generated end @rnmapbox/maps-rnmapboxmapsimpl
 target 'curatedapp' do
   use_expo_modules!
 
