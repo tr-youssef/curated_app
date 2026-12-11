@@ -6,9 +6,13 @@ import { featureCollection, feature, point } from "@turf/helpers";
 import { Icon } from "@rneui/themed";
 import Button from "../components/Button.js";
 
-Mapbox.setAccessToken(
-  "sk.eyJ1IjoiZGppbnBhcmsxIiwiYSI6ImNsczc5amF0bzFxcGcybGw4eDdtanAwajgifQ.xMLaVK6pM389orTVSH9oDw"
-);
+// Public Mapbox token (pk.), set in .env or as an EAS environment variable.
+// Never put a secret (sk.) token here: everything in this file ships in the app.
+const MAPBOX_ACCESS_TOKEN = process.env.EXPO_PUBLIC_MAPBOX_ACCESS_TOKEN;
+if (!MAPBOX_ACCESS_TOKEN) {
+  console.warn("EXPO_PUBLIC_MAPBOX_ACCESS_TOKEN is not set; the map will not load.");
+}
+Mapbox.setAccessToken(MAPBOX_ACCESS_TOKEN);
 
 function Map() {
   const mapRef = useRef(null);
